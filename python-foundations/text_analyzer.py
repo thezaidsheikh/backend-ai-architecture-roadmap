@@ -9,5 +9,6 @@ def analyze_text(text):
     return {"word_count": len(words), "most_frequent_words": word_counts.most_common(5)}
 
 
-result = analyze_text("Python is great. Python is powerful!")
-print(result)
+if __name__ == "__main__":
+    result = analyze_text("Python is great. Python is powerful!")
+    print(result)

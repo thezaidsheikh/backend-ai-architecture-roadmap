@@ -15,13 +15,26 @@ developer = {
 # print(developer.keys())  # Print all dictionary keys
 # print(developer.values())  # Print all dictionary values
 
+# 1. Iterate over all items
 for key, value in developer.items():
     print(key, ":", value)
-    if key == "company":
-        print("Company is present in the dictionary.")
-    else:
-        print("Company is not present in the dictionary.")
-    if key == "salary":
-        print("Salary is present in the dictionary.")
-    else:
-        print("Salary is not present in the dictionary.")
+
+# 2. Print only keys
+for key in developer.keys():
+    print(key)
+
+# 3. Print only values
+for value in developer.values():
+    print(value)
+
+# 4. Check company
+if "company" in developer:
+    print("Company is present")
+else:
+    print("Company is not present")
+
+# 5. Check salary
+if "salary" in developer:
+    print("Salary is present")
+else:
+    print("Salary is not present")
